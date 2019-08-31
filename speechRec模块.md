@@ -2,13 +2,13 @@
 speechRec模块所有功能仅为调用百度智能云的语音识别接口，将语音文件读取，并转为utf-8编码的文字。输入为单个文件，输出为该文件识别出文字内容的单条字符串。
 
 ## 模块使用
-项目的starter.py中已经提供了一个调用示例，使用步骤如下：
-1. 首先应导入speechRec模块，在CoreSource目录下。
-2. 调用函数speechRec.do_tts(file_path, file_format)。
+项目的`starter.py`中已经提供了一个调用示例，使用步骤如下：
+1. 首先应导入`speechRec`模块，在`CoreSource`目录下。
+2. 调用函数`speechRec.do_tts(file_path, file_format)`。
 
 输入参数说明如下：
-- file_path：string类型，音频文件的存放目录。
-- file_format：string类型，音频文件的格式，支持pcm/wav/amr。
+- `file_path`：string类型，音频文件的存放目录。
+- `file_format`：string类型，音频文件的格式，支持pcm/wav/amr。
 
 输出参数说明如下：
 - utf-8编码的字符串，语音识别结果。
